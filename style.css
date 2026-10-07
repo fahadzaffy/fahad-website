@@ -70,3 +70,38 @@ h1{
     text-shadow: 8px 8px 18px #141415, -8px -8px 18px #053f87;
     font-weight: 400;
 }
+
+/*Media Queries for adjustable screens 
+downsize text based on screen resolutions*/
+@media (max-width: 768px) {
+    h1 {
+        font-size: 36px; 
+    }
+    
+    .logo {
+        font-size: 24px; 
+    }
+    
+    nav a {
+        font-size: 16px; 
+    }
+}
+
+/* phones/devices below 480px */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 26px; /
+    }
+
+    /*switch to column view when out of space keeping everything centered*/
+    .navbar {
+        flex-direction: column; 
+        gap: 12px;             
+        padding: 1rem 1rem;     
+        align-items: center;    
+    }
+
+    nav {
+        gap: 1rem; 
+    }
+}
