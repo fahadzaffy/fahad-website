@@ -1,20 +1,31 @@
+/*import google font Changa One*/
+@import url('https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&display=swap');
+
 *{
     box-sizing: border-box;
     margin: 0;
 }
-
+html{
+scroll-behavior: smooth;
+}
 body{
     background: rgb(15, 15, 15);
     color: rgb(0, 0, 0);
     font-family: "Changa One";
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    
 }
 a{
     text-decoration: none;
     color: #c1c9d3;
 }
-
 .navbar{
-    width: min(1150px, calc(100% - 20%));
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    width: min(1150px, calc(100% - 10%));
     background: rgb(11, 11, 11);
     box-shadow: 8px 8px 18px #507fb9, -8px -8px 18px #507fb9; 
     margin: 25px auto;
@@ -24,7 +35,6 @@ a{
     align-items: center;
     border-radius: 18px;
 }
-
 .navbar a:hover{
     color:rgb(5, 200, 135);
     transform: translateY(-3px);
@@ -35,41 +45,97 @@ a{
     font-size: 30px;
     font-weight: 800;
     letter-spacing: 2px;
+    padding-right: auto;
 
 }
-
 nav{
     display: flex;
     gap: 32px;
 }
-
 nav a{
     color: aliceblue;
     font-size: 18px;
     transition: .3s;
     
 }
-nav a:hover{
+nav a:hover a:scr{
     color:aliceblue;
     transform: translateY(-3px);
+    
 }
 .changa-one-regular {
   font-family: "Changa One", sans-serif;
   font-weight: 400;
   font-style: normal;
 }
-
 .changa-one-regular-italic {
   font-family: "Changa One", sans-serif;
   font-weight: 400;
   font-style: italic;
 }
-
 h1{
     font-size: 50px;
     text-shadow: 8px 8px 18px #141415, -8px -8px 18px #053f87;
     font-weight: 400;
+    
 }
+.projects {
+    color: aliceblue;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    padding-top: 0rem;
+    padding-bottom: 7rem;
+    
+}
+/*cards and card images*/
+.image-content, .card-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 14px;
+
+
+}
+.card-wrapper{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    gap: 24px;
+    padding: 40px 20px;
+    min-height: 100vh;
+    scroll-margin-top: 80px;
+    
+}
+.card{
+    width: 220px;
+    height: 240px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    background-color:#fefefe;
+    padding-bottom: 20px;
+    
+}
+.card-image{
+    position: relative;
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    background: #fff;
+    padding: 3px;
+    margin: 0 auto;
+}
+.card-img{
+    display: block;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #4070f4;
+     
+}
+
 
 /*Media Queries for adjustable screens 
 downsize text based on screen resolutions*/
@@ -98,10 +164,22 @@ downsize text based on screen resolutions*/
         flex-direction: column; 
         gap: 12px;             
         padding: 1rem 1rem;     
-        align-items: center;    
+        align-items: center;
+        font-size: 14px;    
     }
 
     nav {
         gap: 1rem; 
     }
+    .card-wrapper{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    gap: 24px;
+    padding: 40px 20px;
+    min-height: 100vh;
+    scroll-margin-top: 130px;
+    
+}
 }
