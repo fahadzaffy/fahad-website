@@ -180,6 +180,14 @@ downsize text based on screen resolutions*/
     padding: 40px 20px;
     min-height: 100vh;
     scroll-margin-top: 130px;
+    }
+    .projects {
+    color: aliceblue;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    padding-top: 0rem;
+    padding-bottom: 10rem;
     
-}
+    }
 }
