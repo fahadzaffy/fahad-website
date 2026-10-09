@@ -22,6 +22,13 @@ a{
     text-decoration: none;
     color: #c1c9d3;
 }
+p{
+    color: aliceblue;
+    font-family: "Arial";
+    font-size: auto;
+
+}
+
 .navbar{
     position: sticky;
     top: 0;
@@ -89,6 +96,22 @@ h1{
     padding-bottom: 0rem;
 }
 
+.slide-container{
+        max-width: 1120px;
+        width: 100%;
+        background-color: transparent; /*switch to transparent after testing*/
+        height: 600px;
+        margin-bottom: 8rem;
+        scroll-margin-top: 40px;
+    }
+
+.slide-content{
+    margin: 0 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
 /*cards and card images*/
 .image-content, .card-content{
     display: flex;
@@ -105,10 +128,22 @@ h1{
     width: 100%;
     gap: 24px;
     padding: 40px 20px;
-    min-height: 100vh;
-    scroll-margin-top: 120px;
+    scroll-margin-top: 140px;
     
 }
+.project-card{
+    width: 770px;
+    height: 450px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgb(209, 209, 209);
+    background-color:#000b2d;
+    padding-bottom: 20px;
+    margin-top: 4rem;
+    margin-bottom: 4rem;
+    scroll-margin-top: 140px;
+    
+}
+
 .card{
     width: 220px;
     height: 240px;
@@ -119,21 +154,19 @@ h1{
     
 }
 .card-image{
-    position: relative;
-    height: 150px;
-    width: 150px;
-    border-radius: 50%;
-    background: #ffffff;
-    padding: 3px;
+    width: 60%;
+    height: 285px;
+    border-radius: 12px;
+    overflow: hidden;
     margin: 0 auto;
+    
 }
 .card-img{
-    display: block;
-    height: 100%;
+
     width: 100%;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 4px solid #4070f4;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 0;
      
 }
 .card-title{
@@ -151,6 +184,20 @@ h1{
     margin-right: 10px;
 }
 
+.swiper {
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.swiper-slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
 /*Media Queries for adjustable screens 
 downsize text based on screen resolutions*/
 @media (max-width: 768px) {
@@ -165,6 +212,32 @@ downsize text based on screen resolutions*/
     nav a {
         font-size: 16px; 
     }
+    .project-card{
+    width: 400px;
+    height: 350px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgb(209, 209, 209);
+    background-color:#000b2d;
+    padding-bottom: 20px;
+    margin-top: -2rem;
+    
+}
+.card-image{
+    width: 60%;
+    height: 140px;
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 0 auto;
+    
+}
+.card-img{
+
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 0;
+     
+}
 }
 
 /* phones/devices below 480px */
@@ -172,6 +245,7 @@ downsize text based on screen resolutions*/
     h1 {
         font-size: 26px; /
     }
+    
 
     /*switch to column view when out of space keeping everything centered*/
     .navbar {
@@ -193,7 +267,7 @@ downsize text based on screen resolutions*/
     gap: 24px;
     padding: 40px 20px;
     min-height: 100vh;
-    scroll-margin-top: 175px;
+    scroll-margin-top: 200px;
     }
     .projects {
     color: aliceblue;
@@ -203,5 +277,25 @@ downsize text based on screen resolutions*/
     padding-top: 0rem;
     padding-bottom: 0rem;
     
+    
     }
+    .project-card{
+    width: 220px;
+    height: 290px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgb(209, 209, 209);
+    background-color:#000b2d;
+    padding-bottom: 20px;
+    margin-top: -2rem;
+    
+}
+p{
+    color: aliceblue;
+    font-family: "Arial";
+    font-size: 8.8px;
+}
+.slide-container{
+        scroll-margin-top: 200px;
+    }
+
 }
