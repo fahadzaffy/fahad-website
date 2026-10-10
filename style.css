@@ -144,7 +144,7 @@ h1{
     padding-bottom: 20px;
     margin-top: 4rem;
     margin-bottom: 4rem;
-    scroll-margin-top: 140px;
+    scroll-margin-top: 120px;
     overflow: hidden;
     
 }
@@ -362,7 +362,7 @@ p{
 }
 
 .card-underline{
-    border-top: 5px aliceblue solid;
+    border-top: 2px aliceblue solid;
     margin-right: 10px;
 }
 
