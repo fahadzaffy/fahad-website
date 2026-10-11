@@ -160,10 +160,11 @@ h1{
 }
 .card-image{
     width: 970px;
-    height: 500px;
+    height: 830px;
     overflow: hidden;
     padding-bottom: -1.5rem;
     margin-left: -22.5rem;
+    margin-top: -10.5rem;
     padding-left: -9.5rem;
     object-fit: contain;
     
@@ -248,13 +249,14 @@ downsize text based on screen resolutions*/
 }
 .card-image{
     width: 550px;
-    height: 300px;
+    height: 800px;
     border-radius: 12px;
     overflow: hidden;
     margin: 0 auto;
     object-fit: contain;
     margin-left: -10.5rem;
     margin-bottom: -10.5rem;
+    margin-top: -15.5rem;
     
     
 }
@@ -320,13 +322,13 @@ downsize text based on screen resolutions*/
 
 .card-image{
     width: 350px;
-    height: 300px;
+    height: 450px;
     border-radius: 12px;
     overflow: hidden;
     margin: 0 auto;
     object-fit: contain;
     margin-left: -6.5rem;
-    margin-top: -3.5rem;
+    margin-top: -7.5rem;
     
     
 }
