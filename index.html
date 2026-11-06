@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <!--Dev Icon Pack-->
@@ -17,9 +17,10 @@
     <!--Navigation Bar via modern flexbox  -->
     <header class="navbar" >
         <a href="#" class="logo">FZ</a>
+        <a > <i class="gg-sun" onclick="toggletheme(event)" style="cursor: pointer;"></i> </a>
         <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
-    </nav>
+        <a href="#experience">Experience</a>
     </header>   
     <div style="text-align: center;" margin-bottom="6px">
         <h1 style="color: aliceblue; margin-top: 6rem; font-family: Changa One;">
@@ -29,7 +30,7 @@
         </h1>
 
         <h2 style="color: aliceblue; margin-top: 10.5rem; font-family: arial; margin-bottom: 18rem; font-size: 20px; width: 75%; margin-left: auto; margin-right: auto; line-height: 1.2;">
-            <span style="color: rgb(177, 220, 229);">
+            <span>
                 
                 Specializing in building scalable Web and Mobile
                 <br>
@@ -183,7 +184,7 @@
         <span > Languages</span>
             <div class="card-underline"></div>
 
-                <div class="card-list" style="font-family: 'Gabriela', serif; font-size: 16px; padding-left: 4px; padding-top: 10px; color: aliceblue;">
+                <div class="card-list">
                     <ul>
                         <li><i class="devicon-python-plain"> Python</i></li>
                         <li><i class="devicon-javascript-plain"> JavaScript</i></li>
@@ -192,6 +193,7 @@
                         <li><i class="devicon-html5-plain"> HTML/CSS</i></li>
                         <li><i class="devicon-dart-plain"> Dart</i></li>
                         <li><i class="devicon-bash-plain"> Bash</i></li>
+                        <li><i class="devicon-typescript-plain"> TypeScript</i></li>
                     </ul>
                 </div>
             </div>
@@ -201,7 +203,7 @@
         <div class="card-title">
                 <span>Frameworks</span>
                 <div class="card-underline"></div>
-                <div class="card-list" style="font-family: 'Gabriela', serif; font-size: 16px; padding-left: 4px; padding-top: 10px; color: aliceblue;">
+                <div class="card-list">
                     <ul>
                         <li style="word-spacing: -4px;"><i class="devicon-reactnative-original"> React/React Native</i></li>
                         <li><i class="devicon-javascript-plain"> JavaScript</i></li>
@@ -219,7 +221,7 @@
         <div class="card-title">
                 <span>Database & Cloud</span>
                 <div class="card-underline"></div>
-                <div class="card-list" style="font-family: 'Gabriela', serif; font-size: 16px; padding-left: 4px; padding-top: 10px; color: aliceblue;">
+                <div class="card-list">
                     <ul>
                         <li><i class="devicon-mysql-plain"> MySQL</i></li>
                         <li><i class="devicon-amazonwebservices-plain"> AWS</i></li>
@@ -237,7 +239,7 @@
         <div class="card-title">
                 <span>Tools & Platforms</span>
                 <div class="card-underline"></div>
-                <div class="card-list" style="font-family: 'Gabriela', serif; font-size: 16px; padding-left: 4px; padding-top: 10px; color: aliceblue;">
+                <div class="card-list">
                     <ul>
                         <li><i class="devicon-git-plain"> Git</i></li>
                         <li><i class="devicon-github-original"> GitHub</i></li>
@@ -255,6 +257,58 @@
      </div>
 
 </body>
+
+<!-- Theme Toggle -->
+<script>
+    function toggletheme(event) {
+        const currentTheme = document.documentElement.getAttribute("data-theme");
+        const newTheme = currentTheme === "dark" ? "light" : "dark";
+        const newIcon = newTheme === "dark" ? "gg-sun" : "gg-moon";
+
+        // FIX: Capture the exact clicked icon element using event context
+        const toggleButton = event ? event.currentTarget : null;
+        
+        let x, y;
+        if (toggleButton) {
+            // get coordinates of the toggle button for animation origin point
+            const rect = toggleButton.getBoundingClientRect();
+            x = rect.left + rect.width / 2;
+            y = rect.top + rect.height / 2;
+        } else { //otherwise, default to center of the view 
+            x = window.innerWidth / 2;
+            y = window.innerHeight / 2;
+        }
+        
+        const endRadius = Math.hypot(
+            Math.max(x, window.innerWidth - x),
+            Math.max(y, window.innerHeight - y)
+        );
+
+        const transition = document.startViewTransition(() => {
+            document.documentElement.setAttribute("data-theme", newTheme);
+            const themeIcon = document.querySelector(".gg-moon, .gg-sun");
+            if (themeIcon) themeIcon.className = newIcon;
+        });
+
+        transition.ready.then(() => {
+            document.documentElement.animate(
+                {
+                    clipPath: [
+                        `circle(0px at ${x}px ${y}px)`,
+                        `circle(${endRadius}px at ${x}px ${y}px)`
+                    ]
+                },
+                {
+                    duration: 350,
+                    easing: 'cubic-bezier(0.7, 1, 0.5, 1)',
+                    pseudoElement: '::view-transition-new(root)'
+                }
+            );
+        });
+    }
+</script>
+
+
 
 <!-- Swiper JS -->
 <script src="javascript/swiper-bundle.min.js"></script>
