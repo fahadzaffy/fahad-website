@@ -276,6 +276,7 @@ h1{
     
 }
 .card-image{
+    position: relative;
     width: 970px;
     height: 830px;
     overflow: hidden;
@@ -287,7 +288,6 @@ h1{
     
 }
 .card-video{
-
     width: 800px;
     height: 600px;
     object-fit: contain;
@@ -503,4 +503,24 @@ p{
     margin-right: 10px;
 }
 
+}
+/* Safari rendering workaround */
+.project-card {
+    position: relative;
+    isolation: isolate;
+}
+
+/* Keep the video behind the text */
+.card-video {
+    position: relative;
+    z-index: 1;
+}
+
+/* Display text above the video */
+.card-content {
+    position: relative;
+    z-index: 2;
+
+    
+    transform: translateZ(0);
 }
