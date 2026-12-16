@@ -294,6 +294,7 @@ h1{
     border-radius: 0;
     margin-left: -8rem;
     margin-top: -1.5rem;
+    z-index: 1;
      
 }
 .card-title{
@@ -388,6 +389,7 @@ downsize text based on screen resolutions*/
     border-radius: 0;
     margin-left: -3.5rem;
     margin-top: -3.5rem;
+    z-index: 1;
     
     
 }
@@ -397,7 +399,7 @@ downsize text based on screen resolutions*/
     height: 120%;
     object-fit: contain;
     border-radius: 0;
-     
+    z-index: 1;
 }
 }
 
@@ -460,6 +462,7 @@ downsize text based on screen resolutions*/
     object-fit: contain;
     margin-left: -3rem;
     margin-top: -4rem;
+     z-index: 1;
     
     
 }
