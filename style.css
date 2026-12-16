@@ -286,12 +286,14 @@ h1{
     object-fit: contain;
     
 }
-.card-img{
+.card-video{
 
-    width: 100%;
-    height: 100%;
+    width: 800px;
+    height: 600px;
     object-fit: contain;
     border-radius: 0;
+    margin-left: -8rem;
+    margin-top: -1.5rem;
      
 }
 .card-title{
@@ -379,23 +381,20 @@ downsize text based on screen resolutions*/
     overflow: hidden;
     
 }
-.card-image{
-    width: 550px;
-    height: 800px;
-    border-radius: 12px;
-    overflow: hidden;
-    margin: 0 auto;
+.card-video{
+    width: 800px;
+    height: 600px;
     object-fit: contain;
-    margin-left: -10.5rem;
-    margin-bottom: -10.5rem;
-    margin-top: -15.5rem;
+    border-radius: 0;
+    margin-left: -3.5rem;
+    margin-top: -3.5rem;
     
     
 }
-.card-img{
+.card-video{
 
-    width: 100%;
-    height: 100%;
+    width: 120%;
+    height: 120%;
     object-fit: contain;
     border-radius: 0;
      
@@ -452,15 +451,15 @@ downsize text based on screen resolutions*/
     
 }
 
-.card-image{
+.card-video{
     width: 350px;
     height: 450px;
     border-radius: 12px;
     overflow: hidden;
     margin: 0 auto;
     object-fit: contain;
-    margin-left: -6.5rem;
-    margin-top: -7.5rem;
+    margin-left: -3rem;
+    margin-top: -4rem;
     
     
 }

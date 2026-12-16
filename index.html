@@ -56,6 +56,37 @@
 
         <div class="swiper-wrapper">
 
+            <!--Project 3-->
+            <div class="swiper-slide">
+
+                <div class="project-card">
+                    <div class="card-title" style="text-align: center;">
+                        M.U.S.E. MARKETPLACE
+                    </div>
+
+                    <div class="card-underline" style="margin-left: 10px;"></div>
+
+                    <div class="horizontal-group">
+
+                        <div class="image-content">
+                        <span></span>
+                        <div class="card-video">
+                            <video id="prj3" autoplay loop muted playsinline class="card-video">
+                                <source src="assets/muse_light.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                    </div>
+
+                    <div class="card-content">
+                        <p>
+                            <br> An upcoming cross-platform marketplace for iOS and Android <br> that connects independent artists with clients looking for custom artwork. 
+                            <br> M.U.S.E. brings artist discovery, messaging and the commission process with other advanced features together in one app.
+                            
+                    </div>
+                    </div>
+                </div>
+            </div>
+
             <!-- Slide 1 -->
             <div class="swiper-slide">
 
@@ -70,8 +101,10 @@
 
                         <div class="image-content">
                         <span></span>
-                        <div class="card-image">
-                            <img src="assets/medtrack.gif" alt="" class="card-img">
+                        <div class="card-video">
+                            <video id="prj1" autoplay loop muted playsinline class="card-video">
+                                <source src="assets/MedTrack_light.mp4" type="video/mp4">
+                            </video>
                         </div>
                     </div>
 
@@ -101,10 +134,13 @@
                     <div class="card-underline" style="margin-left: 10px;"></div>
 
                     <div class="horizontal-group">
+
                         <div class="image-content">
                         <span></span>
-                        <div class="card-image">
-                            <img src="assets/chatbot.gif" alt="" class="card-img">
+                        <div class="card-video">
+                            <video id="prj2" autoplay loop muted playsinline class="card-video">
+                                <source src="assets/chatbot_light.mp4" type="video/mp4">
+                            </video>
                         </div>
                     </div>
 
@@ -119,53 +155,30 @@
             </div>
             <!-- End Project 2 -->
 
-            <!--Project 3-->
-            <div class="swiper-slide">
-
-                <div class="project-card">
-                    <div class="card-title" style="text-align: center;">
-                        M.U.S.E. MARKETPLACE
-                    </div>
-
-                    <div class="card-underline" style="margin-left: 10px;"></div>
-
-                    <div class="horizontal-group">
-                        <div class="image-content">
-                        <span></span>
-                        <div class="card-image">
-                            <img src="assets/MM.gif" alt="" class="card-img">
-                        </div>
-                    </div>
-
-                    <div class="card-content">
-                        <p>
-                            <br> An upcoming mobile marketplace designed to connect <br> independent artists with clients seeking custom artwork and <br> commissions.
-                            Focused on simplifying artist discovery, communication, and the commission process.
-                    </div>
-                    </div>
-                </div>
-            </div>
             <!--Project 4-->
             <div class="swiper-slide">
 
                 <div class="project-card">
                     <div class="card-title" style="text-align: center;">
-                        Employee Scheduling Application
+                        Employee Scheduling
                     </div>
 
                     <div class="card-underline" style="margin-left: 10px;"></div>
 
-                    <div class="horizontal-group">
+                   <div class="horizontal-group">
+
                         <div class="image-content">
                         <span></span>
-                        <div class="card-image">
-                            <img src="assets/employeesch.gif" alt="" class="card-img">
+                        <div class="card-video">
+                            <video id="prj4" autoplay loop muted playsinline class="card-video">
+                                <source src="assets/ESS_light.mp4" type="video/mp4">
+                            </video>
                         </div>
                     </div>
 
                     <div class="card-content">
                         <p>
-                            An early-stage application prototype integrating Firebase Authentication, Cloud Firestore, and a calendar interface. Future development will focus on employee scheduling, shift management, and role-based access control.
+                            An early-stage application prototype integrating Firebase Authentication, Cloud Firestore, features include shift management, and role-based access control.
                         </p>
                     </div>
                     </div>
@@ -211,8 +224,7 @@
                 <div class="card-underline"></div>
                 <div class="card-list">
                     <ul>
-                        <li style="word-spacing: -4px;"><i class="devicon-reactnative-original"> React/React Native</i></li>
-                        <li><i class="devicon-javascript-plain"> JavaScript</i></li>
+                        <li style="word-spacing: -4px;"><i class="devicon-reactnative-original">React Native</i></li>
                         <li><i class="devicon-nodejs-plain"> Node.js</i></li>
                         <li><i class="devicon-fastapi-plain"> FastAPI</i></li>
                         <li><i class="devicon-spring-original"> Spring</i></li>
@@ -225,7 +237,7 @@
 
         <div class="card">
         <div class="card-title">
-                <span>Database & Cloud</span>
+                <span>Database/Cloud</span>
                 <div class="card-underline"></div>
                 <div class="card-list">
                     <ul>
@@ -243,7 +255,7 @@
 
         <div class="card">
         <div class="card-title">
-                <span>Tools & Platforms</span>
+                <span>Tools</span>
                 <div class="card-underline"></div>
                 <div class="card-list">
                     <ul>
@@ -267,9 +279,62 @@
 <!-- Theme Toggle -->
 <script>
     function toggletheme(event) {
-        const currentTheme = document.documentElement.getAttribute("data-theme");
-        const newTheme = currentTheme === "dark" ? "light" : "dark";
-        const newIcon = newTheme === "dark" ? "gg-sun" : "gg-moon";
+            const currentTheme = document.documentElement.getAttribute("data-theme");
+            const newTheme = currentTheme === "dark" ? "light" : "dark";
+            const newIcon = newTheme === "dark" ? "gg-sun" : "gg-moon";
+
+            // Helper to swap source and keep playback position on theme toggle 
+            const swapVideo = (id, baseName) => {
+            const video = document.getElementById(id);
+            if (!video) return;
+
+            const savedTime = video.currentTime;
+            const wasPlaying = !video.paused;
+
+            video.src = `assets/${baseName}_${newTheme}.mp4`;
+            video.load();
+
+            video.addEventListener("loadedmetadata", () => {
+            video.currentTime = savedTime;
+            if (wasPlaying) video.play();
+            }, { once: true });
+            };
+
+            // Swap all 4 project videos
+            swapVideo("prj1", "MedTrack");
+            swapVideo("prj2", "chatbot");
+            swapVideo("prj3", "muse");
+            swapVideo("prj4", "ess");
+
+            if (newTheme ==="dark"){
+
+                const video_1 =  document.getElementById("prj1");
+                video_1.src = "assets/MedTrack_dark.mp4";   
+
+                const video_2 =  document.getElementById("prj2");
+                video_2.src = "assets/chatbot_dark.mp4";
+
+                const video_3 = document.getElementById("prj3");
+                video_3.src = "assets/muse_dark.mp4";
+
+
+
+                const video_4 = document.getElementById("prj4");
+                video_4.src = "assets/ess_dark.mp4";
+            }
+            else{
+                const video_1 =  document.getElementById("prj1");
+                video_1.src = "assets/MedTrack_light.mp4";   
+
+                const video_2 =  document.getElementById("prj2");
+                video_2.src = "assets/chatbot_light.mp4";
+
+                const video_3 = document.getElementById("prj3");
+                video_3.src = "assets/muse_light.mp4";
+
+                const video_4 = document.getElementById("prj4");
+                video_4.src = "assets/ess_light.mp4";
+            }
 
         // FIX: Capture the exact clicked icon element using event context
         const toggleButton = event ? event.currentTarget : null;
