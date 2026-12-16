@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,8 +18,10 @@
     <header class="navbar" >
         <a href="#" class="logo">FZ</a>
         <a > <i class="gg-sun" onclick="toggletheme(event)" style="cursor: pointer;"></i> </a>
-        <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        
+        
     </header>   
     <div style="text-align: center;" margin-bottom="6px">
         <h1 style="color: aliceblue; margin-top: 6rem; font-family: Changa One;">
@@ -28,31 +30,95 @@
             <span style="color: rgb(0, 208, 255);">Full-Stack Engineer</span>
         </h1>
 
-        <h2 style="color: aliceblue; margin-top: 10.5rem; font-family: arial; margin-bottom: 18rem; font-size: 20px; width: 75%; margin-left: auto; margin-right: auto; line-height: 1.2;">
-            <span >
-                
-                Full-Stack & Mobile Developer
-                <br>
-                 building scalable web and mobile applications 
-                 <br> 
-                 focused on performance and UX.
-                 <br><br>
-                 <span>
-
-                   Proficient in RESTful architecture, containerization (Docker, CI/CD), and integrating AI/ML 
-                   pipelines (Scikit-learn, Pandas) with modern relational and NoSQL databases.
-                </span>
-
-                    <br>
-                
-
-            </span>
-        </h2>
+        
     </div>
-        <!-- Projects Section -->
-    <span class="projects">Featured Projects</span>
 
-    <div id="projects" class="slide-container swiper">
+        <!-- Skills Section-->
+     <span class="projects" style="margin-top: 7rem;">Skills</span>
+     <div id="skills" class="card-wrapper">
+        <div class="card">
+        <div class = "card-title" >
+        <span > Languages</span>
+            <div class="card-underline"></div>
+
+                <div class="card-list">
+                    <ul>
+                        <li><i class="devicon-python-plain"> Python</i></li>
+                        <li><i class="devicon-javascript-plain"> JavaScript</i></li>
+                        <li><i class="devicon-swift-plain"> Swift</i></li>
+                        <li><i class="devicon-kotlin-plain"> Kotlin</i></li>
+                        <li><i class="devicon-html5-plain"> HTML/CSS</i></li>
+                        <li><i class="devicon-dart-plain"> Dart</i></li>
+                        <li><i class="devicon-bash-plain"> Bash</i></li>
+                        <li><i class="devicon-typescript-plain"> TypeScript</i></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+        <div class="card-title">
+                <span>Frameworks</span>
+                <div class="card-underline"></div>
+                <div class="card-list">
+                    <ul>
+                        <li style="word-spacing: -4px;"><i class="devicon-reactnative-original">React Native</i></li>
+                        <li><i class="devicon-nodejs-plain"> Node.js</i></li>
+                        <li><i class="devicon-fastapi-plain"> FastAPI</i></li>
+                        <li><i class="devicon-spring-original"> Spring</i></li>
+                        <li><i class="devicon-bootstrap-plain"> Bootstrap</i></li>
+                        <li><i class="devicon-angular-plain"> Angular</i></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+        <div class="card-title">
+                <span>Database/Cloud</span>
+                <div class="card-underline"></div>
+                <div class="card-list">
+                    <ul>
+                        <li><i class="devicon-mysql-plain"> MySQL</i></li>
+                        <li><i class="devicon-amazonwebservices-plain"> AWS</i></li>
+                        <li><i class="devicon-mongodb-plain"> MongoDB</i></li>
+                        <li><i class="devicon-firebase-plain"> Firebase</i></li>
+                        <li><i class="devicon-supabase-plain"> Supabase</i></li>
+                        <li><i class="devicon-oracle-plain"> Oracle</i></li>
+                        <li><i class="devicon-postgresql-plain"> PostgreSQL</i></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+        <div class="card-title">
+                <span>Tools</span>
+                <div class="card-underline"></div>
+                <div class="card-list">
+                    <ul>
+                        <li><i class="devicon-git-plain"> Git</i></li>
+                        <li><i class="devicon-github-original"> GitHub</i></li>
+                        <li><i class="devicon-docker-plain"> Docker</i></li>
+                        <li style="word-spacing: -4px;"><i class="devicon-githubactions-plain"> GitHub Actions</i></li>
+                        <li><i class="devicon-jira-plain"> Jira</i></li>
+                        <li><i class="devicon-apple-plain"> macOS</i></li>
+                        <li><i class="devicon-windows8-plain"> Windows</i></li>
+                        <li><i class="devicon-linux-plain"> Linux</i></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+     </div>
+
+
+
+
+        <!-- Projects Section -->
+    <span class="projects" style="margin-top: 4.5rem;">Featured Projects</span>
+
+    <div id="projects" class="slide-container swiper" style="margin-bottom: -3rem; margin-top: 3rem;"> 
 
         <div class="swiper-wrapper">
 
@@ -194,85 +260,32 @@
         </div>
         <!-- End Slide Container -->
 
-
-    <!-- Skills Section-->
-     <span class="projects" style="margin-top: 7rem;">Skills</span>
-     <div id="skills" class="card-wrapper">
-        <div class="card">
+    <div class="card-wrapper" >
+        <div class="project-card" style="width: 25%; height: 35%;">
         <div class = "card-title" >
-        <span > Languages</span>
-            <div class="card-underline"></div>
+            <div class="card-underline" style="border-top: 5px var(--underline-color) solid;">  </div>
+            <div class="card-content" style="font-size: small;">
+            
+                <ul >
+                    <li>  Full-Stack & Mobile Developer </li>
+                    <li>  Scalable web and mobile applications </li>
+                    <li>  Focus on performance and UX. </li>
+                    <li>  RESTful architecture </li>
+                    <li>  Containerization (Docker, CI/CD) </li>
+                    <li>  AI/ML Integration </li>
+                    <li>  Relational & NoSQL databaseses </li>
+                    
 
-                <div class="card-list">
-                    <ul>
-                        <li><i class="devicon-python-plain"> Python</i></li>
-                        <li><i class="devicon-javascript-plain"> JavaScript</i></li>
-                        <li><i class="devicon-swift-plain"> Swift</i></li>
-                        <li><i class="devicon-kotlin-plain"> Kotlin</i></li>
-                        <li><i class="devicon-html5-plain"> HTML/CSS</i></li>
-                        <li><i class="devicon-dart-plain"> Dart</i></li>
-                        <li><i class="devicon-bash-plain"> Bash</i></li>
-                        <li><i class="devicon-typescript-plain"> TypeScript</i></li>
-                    </ul>
-                </div>
+
+                </ul>
             </div>
-        </div>
+           
+        </h2>
 
-        <div class="card">
-        <div class="card-title">
-                <span>Frameworks</span>
-                <div class="card-underline"></div>
-                <div class="card-list">
-                    <ul>
-                        <li style="word-spacing: -4px;"><i class="devicon-reactnative-original">React Native</i></li>
-                        <li><i class="devicon-nodejs-plain"> Node.js</i></li>
-                        <li><i class="devicon-fastapi-plain"> FastAPI</i></li>
-                        <li><i class="devicon-spring-original"> Spring</i></li>
-                        <li><i class="devicon-bootstrap-plain"> Bootstrap</i></li>
-                        <li><i class="devicon-angular-plain"> Angular</i></li>
-                    </ul>
-                </div>
-            </div>
         </div>
-
-        <div class="card">
-        <div class="card-title">
-                <span>Database/Cloud</span>
-                <div class="card-underline"></div>
-                <div class="card-list">
-                    <ul>
-                        <li><i class="devicon-mysql-plain"> MySQL</i></li>
-                        <li><i class="devicon-amazonwebservices-plain"> AWS</i></li>
-                        <li><i class="devicon-mongodb-plain"> MongoDB</i></li>
-                        <li><i class="devicon-firebase-plain"> Firebase</i></li>
-                        <li><i class="devicon-supabase-plain"> Supabase</i></li>
-                        <li><i class="devicon-oracle-plain"> Oracle</i></li>
-                        <li><i class="devicon-postgresql-plain"> PostgreSQL</i></li>
-                    </ul>
-                </div>
-            </div>
         </div>
+    </div>
 
-        <div class="card">
-        <div class="card-title">
-                <span>Tools</span>
-                <div class="card-underline"></div>
-                <div class="card-list">
-                    <ul>
-                        <li><i class="devicon-git-plain"> Git</i></li>
-                        <li><i class="devicon-github-original"> GitHub</i></li>
-                        <li><i class="devicon-docker-plain"> Docker</i></li>
-                        <li style="word-spacing: -4px;"><i class="devicon-githubactions-plain"> GitHub Actions</i></li>
-                        <li><i class="devicon-jira-plain"> Jira</i></li>
-                        <li><i class="devicon-apple-plain"> macOS</i></li>
-                        <li><i class="devicon-windows8-plain"> Windows</i></li>
-                        <li><i class="devicon-linux-plain"> Linux</i></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-
-     </div>
 
 </body>
 
@@ -385,4 +398,4 @@
 
 <!-- JavaScript -->
  <script src="javascript/script.js"></script> 
-</html>
+</html> 
