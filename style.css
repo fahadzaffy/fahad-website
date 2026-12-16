@@ -350,6 +350,7 @@ downsize text based on screen resolutions*/
         margin-left: -9.5rem;
         object-fit: contain;
         height: 330px;
+        z-index: 2;   
     }
 
     p{
@@ -472,7 +473,7 @@ downsize text based on screen resolutions*/
         object-fit: contain;
         height: 200px;
         width: 150px;
-        
+        z-index: 2;   
  }
 p{
     width: 75px;
