@@ -342,6 +342,8 @@ h1{
 
 
 
+
+
 .slogan-card{
     width: 380px;
     height: 265px;
@@ -628,7 +630,7 @@ p{
 
 #lab-image img {
     display: block;
-    width: 100%;
+    width: 150%;
     height: auto;
     border-radius: 10px;
 }
@@ -658,7 +660,7 @@ p{
     }
 
     #lab-image, .home-lab-content {
-        width: 100%;
+        width: 55%;
         flex: none;
     }
 }
