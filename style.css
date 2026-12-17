@@ -497,10 +497,6 @@ downsize text based on screen resolutions*/
     #projects .card-content p {
         font-size: 12px;
     }
-
-
-
-
     .card-content{
         margin-top: 2.5rem;
         margin-left: -9.5rem;
@@ -558,6 +554,17 @@ downsize text based on screen resolutions*/
     border-radius: 0;
     z-index: 1;
 }
+
+
+    .home-lab-layout {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    #lab-image, .home-lab-content {
+        width: 55%;
+        flex: none;
+    }
 }
 
 /* phones/devices below 480px */
@@ -582,8 +589,11 @@ downsize text based on screen resolutions*/
         gap: 8px;
         padding: 6px 12px;
     }
+    #projects .image-content{
+        margin-bottom: -13rem;
 
-    #projects .image-content,
+    }
+    
     #projects .card-content {
         flex: none;
         width: 100%;
@@ -789,14 +799,3 @@ p{
     font-family: Arial, sans-serif;
 }
 
-@media (max-width: 768px) {
-    .home-lab-layout {
-        flex-direction: column;
-        gap: 12px;
-    }
-
-    #lab-image, .home-lab-content {
-        width: 55%;
-        flex: none;
-    }
-}
