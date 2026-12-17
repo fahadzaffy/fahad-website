@@ -1,4 +1,4 @@
-<!-- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,6 +19,7 @@
         <a href="#" class="logo">FZ</a>
         <a > <i class="gg-sun" onclick="toggletheme(event)" style="cursor: pointer;"></i> </a>
         <a href="#projects">Projects</a>
+        <a href="#homelab">Home Lab Setup</a>
         
         
     </header>   
@@ -31,6 +32,7 @@
 
         
     </div>
+    <div>
 
         <!-- Skills Section-->
      <span class="projects" style="margin-top: 7rem;" >Skills</span>
@@ -114,172 +116,231 @@
 
 
 
-        <!-- Projects Section -->
-    <span class="projects" style="margin-top: 12rem;">Featured Projects</span>
+            <!-- Projects Section -->
+        <span class="projects" style="margin-top: 12rem;">Featured Projects</span>
 
-    <div id="projects" class="slide-container swiper" style="margin-bottom: -5.5rem; margin-top: 3rem;"> 
+        <div id="projects" class="slide-container swiper" style="margin-bottom: -5.5rem; margin-top: 3rem;"> 
 
-        <div class="swiper-wrapper">
+            <div class="swiper-wrapper">
 
-            <!--Project 3-->
-            <div class="swiper-slide">
+                <!--Project 3-->
+                <div class="swiper-slide">
 
-                <div class="project-card">
-                    <div class="card-title" style="text-align: center;">
-                        M.U.S.E. MARKETPLACE
+                    <div class="project-card">
+                        <div class="card-title" style="text-align: center;">
+                            M.U.S.E. MARKETPLACE
+                        </div>
+
+                        <div class="card-underline" style="margin-left: 10px;"></div>
+
+                        <div class="tech-tags" style="margin-bottom:-2rem;">
+                            <span>React Native</span>
+                            <span>Expo</span>
+                            <span>TypeScript</span>
+                            <span>Supabase</span>
+                            <span>FastAPI</span>
+                        </div>
+
+                        <div class="horizontal-group">
+
+                            <div class="image-content">
+                            <span></span>
+                            <div class="card-video">
+                                <video id="prj3" autoplay loop muted playsinline class="card-video">
+                                    <source src="assets/muse_light.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+
+                        <div class="card-content">
+                            <p>
+                                <br> An upcoming cross-platform marketplace for iOS and Android <br> that connects independent artists with clients looking for custom artwork. 
+                                <br> M.U.S.E. brings artist discovery, messaging and the commission process with other advanced features together in one app.
+                            </p>
+                                
+                        </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 1 -->
+                <div class="swiper-slide">
+
+                    <div class="project-card">
+                        <div class="card-title" style="text-align: center;">
+                            MedTrack
+                        </div>
+
+                        <div class="card-underline" style="margin-left: 10px;"></div>
+
+                        <div class="tech-tags" style="margin-bottom:-2rem;">
+                            <span>Swift</span>
+                            <span>SwiftUI</span>
+                            <span>FastAPI</span>
+                            <span>Supabase</span>
+                            <span>APNs</span>
+                        </div>
+
+                        <div class="horizontal-group">
+
+                            <div class="image-content">
+                            <span></span>
+                            <div class="card-video">
+                                <video id="prj1" autoplay loop muted playsinline class="card-video">
+                                    <source src="assets/MedTrack_light.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+
+                        <div class="card-content">
+                            <p>
+                                Mobile / Full Stack medication tracking application built with Swift & SwiftUI, FastAPI, and Supabase.
+                                Designed to help users manage their medications, set reminders, and track their health data. The app features a user-friendly interface and real-time notifications utilizing Apple Push Notification Service.
+                            </p>
+                        </div>
+
+                        </div>
+
+
                     </div>
 
-                    <div class="card-underline" style="margin-left: 10px;"></div>
+                </div>
+                <!-- End Project 1 -->
+                
+                <!-- Project 2 -->
+                <div class="swiper-slide">
+
+                    <div class="project-card">
+                        <div class="card-title" style="text-align: center;">
+                            Local AI Chatbot Integration
+                        </div>
+
+                        <div class="card-underline" style="margin-left: 10px;"></div>
+
+                        <div class="tech-tags" style="margin-bottom:-2rem;">
+                            <span>Python</span>
+                            <span>FastAPI</span>
+                            <span>LM Studio</span>
+                            <span>REST API</span>
+                            <span>LLM</span>
+                        </div>
+
+                        <div class="horizontal-group">
+
+                            <div class="image-content">
+                            <span></span>
+                            <div class="card-video">
+                                <video id="prj2" autoplay loop muted playsinline class="card-video">
+                                    <source src="assets/chatbot_light.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+
+                        <div class="card-content">
+                            <p>
+                            <br> Developed an AI-powered chatbot using Python, FastAPI, and <br> LM Studio to integrate a locally hosted
+                                LLM with a web interface & implemented REST API communication to process user prompts and return AI-generated responses.
+                            </p>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End Project 2 -->
+
+                <!--Project 4-->
+                <div class="swiper-slide">
+
+                    <div class="project-card">
+                        <div class="card-title" style="text-align: center;">
+                            Employee Scheduling
+                        </div>
+
+                        <div class="card-underline" style="margin-left: 10px;"></div>
+
+                        <div class="tech-tags" style="margin-bottom:-2rem;">
+                            <span>Firebase Auth</span>
+                            <span>Cloud Firestore</span>
+                            <span>Swift</span>
+                            <span>SwiftUI</span>
+                        </div>
 
                     <div class="horizontal-group">
 
-                        <div class="image-content">
-                        <span></span>
-                        <div class="card-video">
-                            <video id="prj3" autoplay loop muted playsinline class="card-video">
-                                <source src="assets/muse_light.mp4" type="video/mp4">
-                            </video>
+                            <div class="image-content">
+                            <span></span>
+                            <div class="card-video">
+                                <video id="prj4" autoplay loop muted playsinline class="card-video">
+                                    <source src="assets/ess_light.mp4" type="video/mp4">
+                                </video>
+                            </div>
+                        </div>
+
+                        <div class="card-content">
+                            <p>
+                                An early-stage application prototype integrating Firebase Authentication, Cloud Firestore, features include shift management, and role-based access control.
+                            </p>
+                        </div>
                         </div>
                     </div>
-
-                    <div class="card-content">
-                        <p>
-                            <br> An upcoming cross-platform marketplace for iOS and Android <br> that connects independent artists with clients looking for custom artwork. 
-                            <br> M.U.S.E. brings artist discovery, messaging and the commission process with other advanced features together in one app.
-                            
-                    </div>
-                    </div>
                 </div>
+                <!--End Project 5-->
             </div>
-
-            <!-- Slide 1 -->
-            <div class="swiper-slide">
-
-                <div class="project-card">
-                    <div class="card-title" style="text-align: center;">
-                        MedTrack
-                    </div>
-
-                    <div class="card-underline" style="margin-left: 10px;"></div>
-
-                    <div class="horizontal-group">
-
-                        <div class="image-content">
-                        <span></span>
-                        <div class="card-video">
-                            <video id="prj1" autoplay loop muted playsinline class="card-video">
-                                <source src="assets/MedTrack_light.mp4" type="video/mp4">
-                            </video>
-                        </div>
-                    </div>
-
-                    <div class="card-content">
-                        <p>
-                             Mobile / Full Stack medication tracking application built with Swift & SwiftUI, FastAPI, and Supabase.
-                            Designed to help users manage their medications, set reminders, and track their health data. The app features a user-friendly interface and real-time notifications utilizing Apple Push Notification Service.
-                        </p>
-                    </div>
-
-                    </div>
-
-
-                </div>
+            <!-- End Swiper Wrapper -->
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
 
             </div>
-            <!-- End Project 1 -->
+            <!-- End Slide Container -->
+
+            <div class="card-wrapper" >
+                <div class="slogan-card">
+                <div class = "card-title" >
+                    <div class="slogan-underline">  </div>
+                    <div id="slogan">
+                        <ul >
+                            <li>  Full-Stack & Mobile Developer </li>
+                            <li>  Scalable web and mobile applications </li>
+                            <li>  Focus on performance and UX. </li>
+                            <li>  RESTful architecture </li>
+                            <li>  Containerization (Docker, CI/CD) </li>
+                            <li>  AI/ML Integration </li>
+                            <li>  Relational & NoSQL databaseses </li>
+                        </ul>
+                    </div>
+                
             
-             <!-- Project 2 -->
-            <div class="swiper-slide">
-
-                <div class="project-card">
-                    <div class="card-title" style="text-align: center;">
-                        Local AI Chatbot Integration
-                    </div>
-
-                    <div class="card-underline" style="margin-left: 10px;"></div>
-
-                    <div class="horizontal-group">
-
-                        <div class="image-content">
-                        <span></span>
-                        <div class="card-video">
-                            <video id="prj2" autoplay loop muted playsinline class="card-video">
-                                <source src="assets/chatbot_light.mp4" type="video/mp4">
-                            </video>
-                        </div>
-                    </div>
-
-                    <div class="card-content">
-                        <p>
-                           <br> Developed an AI-powered chatbot using Python, FastAPI, and <br> LM Studio to integrate a locally hosted
-                            LLM with a web interface & implemented REST API communication to process user prompts and return AI-generated responses.
-                        </p>
-                    </div>
-                    </div>
                 </div>
             </div>
-            <!-- End Project 2 -->
+        </div>
+        <div id="homelab" class="card-wrapper home-lab-wrapper">
+        <div class="project-card home-lab-card">
+            <div class="card-title" style="text-align: center;">Home Lab & Infrastructure</div>
+            <div class="slogan-underline" style="margin-left: 10px;"></div>
 
-            <!--Project 4-->
-            <div class="swiper-slide">
+            <div class="home-lab-layout">
+                <div id="lab-image">
+                    <img id="diagram-image" src="assets/homelab_light.png" alt="Home lab infrastructure diagram">
+                </div>
 
-                <div class="project-card">
-                    <div class="card-title" style="text-align: center;">
-                        Employee Scheduling
-                    </div>
-
-                    <div class="card-underline" style="margin-left: 10px;"></div>
-
-                   <div class="horizontal-group">
-
-                        <div class="image-content">
-                        <span></span>
-                        <div class="card-video">
-                            <video id="prj4" autoplay loop muted playsinline class="card-video">
-                                <source src="assets/ess_light.mp4" type="video/mp4">
-                            </video>
-                        </div>
-                    </div>
-
-                    <div class="card-content">
-                        <p>
-                            An early-stage application prototype integrating Firebase Authentication, Cloud Firestore, features include shift management, and role-based access control.
-                        </p>
-                    </div>
-                    </div>
+                <div class="home-lab-content">
+                            <p>
+                            Designed and configured a personal home lab environment enabling on-demand remote access to Windows workstation
+                            through a secure VPN tunnel via tailscale connected through a Raspberry Pi always-on wake-on-LAN utility and SSH connectivity 
+                            across multiple devices. 
+                            </p>
                 </div>
             </div>
-            <!--End Project 5-->
-        </div>
-        <!-- End Swiper Wrapper -->
-        <div class="swiper-button-next"></div>
-        <div class="swiper-button-prev"></div>
-        <div class="swiper-pagination"></div>
 
-        </div>
-        <!-- End Slide Container -->
-
-    <div class="card-wrapper" >
-        <div class="slogan-card">
-        <div class = "card-title" >
-            <div class="slogan-underline">  </div>
-            <div id="slogan">
-                <ul >
-                    <li>  Full-Stack & Mobile Developer </li>
-                    <li>  Scalable web and mobile applications </li>
-                    <li>  Focus on performance and UX. </li>
-                    <li>  RESTful architecture </li>
-                    <li>  Containerization (Docker, CI/CD) </li>
-                    <li>  AI/ML Integration </li>
-                    <li>  Relational & NoSQL databaseses </li>
-                    
-
-
-                </ul>
+            <div class="tech-tags">
+                <span>Linux</span>
+                <span>Raspberry Pi</span>
+                <span>SSH</span>
+                <span>Networking</span>
+                <span>Wake-on-LAN</span>
+                <span>Windows</span>
+                <span>macOS</span>
             </div>
-           
-        </h2>
-
         </div>
         </div>
     </div>
@@ -293,8 +354,11 @@
             const currentTheme = document.documentElement.getAttribute("data-theme");
             const newTheme = currentTheme === "dark" ? "light" : "dark";
             const newIcon = newTheme === "dark" ? "gg-sun" : "gg-moon";
+            
+            const diagram = document.getElementById("diagram-image")
 
             // Helper to swap source and keep playback position on theme toggle 
+            
             const swapVideo = (id, baseName) => {
             const video = document.getElementById(id);
             if (!video) return;
@@ -319,6 +383,9 @@
 
             if (newTheme ==="dark"){
 
+                diagram.src = "assets/homelab_dark.png"
+
+
                 const video_1 =  document.getElementById("prj1");
                 video_1.src = "assets/MedTrack_dark.mp4";   
 
@@ -328,11 +395,13 @@
                 const video_3 = document.getElementById("prj3");
                 video_3.src = "assets/muse_dark.mp4";
 
-
                 const video_4 = document.getElementById("prj4");
                 video_4.src = "assets/ess_dark.mp4";
+
             }
             else{
+                diagram.src ="assets/homelab_light.png"
+
                 const video_1 =  document.getElementById("prj1");
                 video_1.src = "assets/MedTrack_light.mp4";   
 
@@ -396,4 +465,4 @@
 
 <!-- JavaScript -->
  <script src="javascript/script.js"></script> 
-</html> 
+</html>
