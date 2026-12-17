@@ -232,7 +232,7 @@ h1{
 
 .card-list{
     font-family: 'Gabriela', serif;
-    font-size: 16px;
+    font-size: 22px;
     padding-left: 4px;
     padding-top: 10px;
     color: var(--p-color);
@@ -266,8 +266,8 @@ h1{
 }
 
 .card{
-    width: 220px;
-    height: 240px;
+    width: 260px;
+    height: 300px;
     border-radius: 20px;
     box-shadow: 0 0 10px rgb(53, 53, 53);
     outline: 1.5px solid #010101;
@@ -341,9 +341,42 @@ h1{
 }
 
 
+
+.slogan-card{
+    width: 380px;
+    height: 265px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgb(53, 53, 53);
+    outline: 1.5px solid #010101;
+    background-color:var(--card-color);
+    padding-bottom: 20px;
+    margin-top: 4rem;
+    margin-bottom: 4rem;
+    scroll-margin-top: 120px;
+    overflow: hidden;
+    
+}
+
+#slogan li{
+    justify-content: center;
+    font-size: 16px;
+    padding-bottom: auto;
+    padding-top: auto;
+    padding-right: auto;
+    
+}
+
+.slogan-underline{
+    border-top: 5px var(--underline-color) solid;
+    margin-bottom: 10px;
+}
+
+
+
 /*Media Queries for adjustable screens 
 downsize text based on screen resolutions*/
 @media (max-width: 768px) {
+
 
     .card-content{
         margin-top: 2.5rem;
@@ -406,6 +439,32 @@ downsize text based on screen resolutions*/
 
 /* phones/devices below 480px */
 @media (max-width: 480px) {
+
+    .slogan-card {
+    width: 320px;
+    height: 240;
+}
+
+/* Centre the list without affecting the card size */
+#slogan ul {
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0 10px 0 20px;
+}
+
+/* Keep the list readable */
+#slogan li {
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+/* Prevent the underline from overlapping text */
+.slogan-underline {
+    margin-bottom: 10px;
+}
+
+
     h1 {
         font-size: 26px; /
     }
@@ -450,9 +509,10 @@ downsize text based on screen resolutions*/
     background-color:var(--card-color);
     padding-bottom: 20px;
     margin-top: -2rem;
-    overflow: hidden;
-    
+    overflow: hidden; 
 }
+
+
 
 .card-video{
     width: 350px;
