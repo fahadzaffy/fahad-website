@@ -568,8 +568,14 @@ downsize text based on screen resolutions*/
 /* phones/devices below 480px */
 @media (max-width: 480px) {
 
+    #projects-header{
+    scroll-margin-top: 5rem;
+}
+
     #projects .project-card {
         width: min(340px, calc(100% - 44px));
+        padding-bottom: 8rem;
+        padding-top: 1rem;
     }
 
     #projects .tech-tags {
@@ -708,9 +714,6 @@ p{
     font-size: 8.5px;
     object-fit: contain;
 }
-.slide-container{
-        scroll-margin-top: 195px;
-    }
 
 .card-title{
     color: var(--slogan-color);
@@ -721,6 +724,10 @@ p{
     padding-left: 10px;
     
     
+}
+
+#projects-header{
+    scroll-margin-top: 5rem;
 }
 
 .card-underline{
@@ -753,6 +760,7 @@ p{
 .home-lab-wrapper {
     min-height: 0;
     scroll-margin-top: 1px;
+    margin-top: 25rem;
 }
 
 .project-card.home-lab-card {
