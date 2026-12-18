@@ -478,6 +478,7 @@ h1{
 downsize text based on screen resolutions*/
 @media (max-width: 768px) {
 
+
     #projects .project-card {
         width: min(400px, calc(100% - 48px));
     }
@@ -563,14 +564,12 @@ downsize text based on screen resolutions*/
         width: 55%;
         flex: none;
     }
+    
 }
 
 /* phones/devices below 480px */
 @media (max-width: 480px) {
-
-    #projects-header{
-    scroll-margin-top: 5rem;
-}
+    
 
     #projects .project-card {
         width: min(340px, calc(100% - 44px));
@@ -727,7 +726,7 @@ p{
 }
 
 #projects-header{
-    scroll-margin-top: 5rem;
+    scroll-margin-top: 3rem;
 }
 
 .card-underline{
@@ -759,8 +758,8 @@ p{
 
 .home-lab-wrapper {
     min-height: 0;
-    scroll-margin-top: 1px;
-    margin-top: 25rem;
+    scroll-margin-top: 8.5rem;
+    margin-top: 2rem;
 }
 
 .project-card.home-lab-card {
