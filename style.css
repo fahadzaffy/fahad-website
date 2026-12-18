@@ -474,6 +474,76 @@ h1{
     line-height: 1.45;
 }
 
+/* Safari rendering workaround */
+.project-card {
+    position: relative;
+    isolation: isolate;
+}
+
+/* Keep the video behind the text */
+.card-video {
+    position: relative;
+    z-index: 1;
+}
+
+/* Display text above the video */
+.card-content {
+    position: relative;
+    z-index: 2;
+
+    
+    transform: translateZ(0);
+}
+
+.home-lab-wrapper {
+    min-height: 0;
+    scroll-margin-top: 0.5rem;
+    margin-top: 2rem;
+}
+
+.project-card.home-lab-card {
+    width: min(770px, 100%);
+    height: auto;
+    padding: 0 12px 20px;
+}
+
+.home-lab-layout {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 10px;
+}
+
+#lab-image {
+    flex: 1 1 65%;
+    min-width: 0;
+}
+
+#lab-image img {
+    display: block;
+    width: 150%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.home-lab-content {
+    flex: 1 1 35%;
+    min-width: 0;
+}
+
+.home-lab-content p {
+    margin: 0;
+    width: auto;
+    height: auto;
+    font-size: clamp(12px, 1.5vw, 16px);
+    line-height: 1.5;
+}
+
+.home-lab-card .tech-tags {
+    margin-top: 10px;
+    font-family: Arial, sans-serif;
+}
+
 /*Media Queries for adjustable screens 
 downsize text based on screen resolutions*/
 @media (max-width: 768px) {
@@ -726,7 +796,7 @@ p{
 }
 
 #projects-header{
-    scroll-margin-top: 3rem;
+    scroll-margin-top: 2.5rem;
 }
 
 .card-underline{
@@ -734,74 +804,10 @@ p{
     margin-right: 10px;
 }
 
-}
-/* Safari rendering workaround */
-.project-card {
-    position: relative;
-    isolation: isolate;
+.home-lab-wrapper{
+    scroll-margin-top: 5rem;
 }
 
-/* Keep the video behind the text */
-.card-video {
-    position: relative;
-    z-index: 1;
 }
 
-/* Display text above the video */
-.card-content {
-    position: relative;
-    z-index: 2;
-
-    
-    transform: translateZ(0);
-}
-
-.home-lab-wrapper {
-    min-height: 0;
-    scroll-margin-top: 8.5rem;
-    margin-top: 2rem;
-}
-
-.project-card.home-lab-card {
-    width: min(770px, 100%);
-    height: auto;
-    padding: 0 12px 20px;
-}
-
-.home-lab-layout {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-    padding: 10px;
-}
-
-#lab-image {
-    flex: 1 1 65%;
-    min-width: 0;
-}
-
-#lab-image img {
-    display: block;
-    width: 150%;
-    height: auto;
-    border-radius: 10px;
-}
-
-.home-lab-content {
-    flex: 1 1 35%;
-    min-width: 0;
-}
-
-.home-lab-content p {
-    margin: 0;
-    width: auto;
-    height: auto;
-    font-size: clamp(12px, 1.5vw, 16px);
-    line-height: 1.5;
-}
-
-.home-lab-card .tech-tags {
-    margin-top: 10px;
-    font-family: Arial, sans-serif;
-}
 
