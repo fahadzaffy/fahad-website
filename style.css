@@ -543,11 +543,29 @@ h1{
     margin-top: 10px;
     font-family: Arial, sans-serif;
 }
+.home-lab-wrapper{
+    scroll-margin-top: -2rem;
+}
 
 /*Media Queries for adjustable screens 
 downsize text based on screen resolutions*/
 @media (max-width: 768px) {
 
+
+    .home-lab-wrapper{
+        scroll-margin-top: 5rem;
+        margin-top: 6.5rem;
+    }
+
+    #projects-header{
+        scroll-margin-top: 8rem;
+    }
+
+    #diagram-image{
+        margin-left: -3rem;
+        
+
+    }
 
     #projects .project-card {
         width: min(400px, calc(100% - 48px));
@@ -602,6 +620,7 @@ downsize text based on screen resolutions*/
     padding-bottom: 20px;
     margin-top: -2rem;
     overflow: hidden;
+
     
 }
 .card-video{
