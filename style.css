@@ -658,12 +658,25 @@ downsize text based on screen resolutions*/
 
 /* phones/devices below 480px */
 @media (max-width: 480px) {
+    .home-lab-content{
+        width: 320px;
+
+    }
+
+    
+    
+    .project-card.home-lab-card{
+       height: 500px;
+
+    }
+    
     
 
     #projects .project-card {
         width: min(340px, calc(100% - 44px));
         padding-bottom: 8rem;
         padding-top: 1rem;
+        height: 540px;
     }
 
     #projects .tech-tags {
@@ -682,7 +695,7 @@ downsize text based on screen resolutions*/
         padding: 6px 12px;
     }
     #projects .image-content{
-        margin-bottom: -13rem;
+        margin-bottom: -8rem;
 
     }
     
@@ -693,7 +706,7 @@ downsize text based on screen resolutions*/
 
     #projects video.card-video {
         aspect-ratio: 4 / 3;
-        max-height: 400px;
+        max-height: 300px;
         padding-right: 14rem;
     }
 
@@ -815,7 +828,7 @@ p{
 }
 
 #projects-header{
-    scroll-margin-top: 2.5rem;
+    scroll-margin-top: 4.5rem;
 }
 
 .card-underline{
@@ -824,7 +837,7 @@ p{
 }
 
 .home-lab-wrapper{
-    scroll-margin-top: 5rem;
+    scroll-margin-top: 10rem;
 }
 
 }
