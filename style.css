@@ -666,7 +666,7 @@ downsize text based on screen resolutions*/
     
     
     .project-card.home-lab-card{
-       height: 500px;
+       height: 400px;
 
     }
     
@@ -676,7 +676,7 @@ downsize text based on screen resolutions*/
         width: min(340px, calc(100% - 44px));
         padding-bottom: 8rem;
         padding-top: 1rem;
-        height: 540px;
+        height: 430px;
     }
 
     #projects .tech-tags {
@@ -702,11 +702,12 @@ downsize text based on screen resolutions*/
     #projects .card-content {
         flex: none;
         width: 100%;
+        margin-top: -2rem;
     }
 
     #projects video.card-video {
         aspect-ratio: 4 / 3;
-        max-height: 300px;
+        max-height: 220px;
         padding-right: 14rem;
     }
 
@@ -828,7 +829,7 @@ p{
 }
 
 #projects-header{
-    scroll-margin-top: 4.5rem;
+    scroll-margin-top: 4rem;
 }
 
 .card-underline{
