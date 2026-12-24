@@ -551,8 +551,10 @@ h1{
 downsize text based on screen resolutions*/
 @media (max-width: 768px) {
 
+    
+
     .project-card.home-lab-card{
-       height: 675px;
+       height: 700px;
 
     }
 
@@ -563,7 +565,7 @@ downsize text based on screen resolutions*/
     }
 
     #projects-header{
-        scroll-margin-top: 8rem;
+        scroll-margin-top: 4.5rem;
     }
 
     #diagram-image{
@@ -573,7 +575,7 @@ downsize text based on screen resolutions*/
     }
 
     #projects .project-card {
-        width: min(400px, calc(100% - 48px));
+        width: min(600px, calc(100% - 48px));
         
     }
 
@@ -592,6 +594,7 @@ downsize text based on screen resolutions*/
     }
     .card-content{
         margin-top: 2.5rem;
+        padding-left: 2rem;
         margin-left: -9.5rem;
         object-fit: contain;
         height: 330px;
@@ -672,7 +675,7 @@ downsize text based on screen resolutions*/
     
     
     .project-card.home-lab-card{
-       height: 500px;
+       height: 530px;
 
     }
     
@@ -682,7 +685,7 @@ downsize text based on screen resolutions*/
         width: min(340px, calc(100% - 44px));
         padding-bottom: 8rem;
         padding-top: 1rem;
-        height: 430px;
+        height: 550px;
     }
 
     #projects .tech-tags {
@@ -791,28 +794,21 @@ downsize text based on screen resolutions*/
     overflow: hidden; 
 }
 
+#projects video.card-video {
+        margin-top: 0.5rem;
+        aspect-ratio: 4 / 3;
+        max-height: 400px;
+        padding-right: 14rem;
+    }
 
-
-.card-video{
-    width: 350px;
-    height: 450px;
-    border-radius: 12px;
-    overflow: hidden;
-    margin: 0 auto;
-    object-fit: contain;
-    margin-left: -3rem;
-    margin-top: -4rem;
-     z-index: 1;
-    
-    
-}
 .card-content{
+        padding-top: 3rem;
         margin-top: 0.5rem;
         margin-left: -23.5rem;
         object-fit: contain;
         height: 200px;
         width: 150px;
-        z-index: 2;   
+        z-index: 1;   
  }
 p{
     width: 75px;
@@ -835,7 +831,7 @@ p{
 }
 
 #projects-header{
-    scroll-margin-top: 9.5rem;
+    scroll-margin-top: 4.5rem;
 }
 
 .card-underline{
