@@ -552,7 +552,7 @@ downsize text based on screen resolutions*/
 @media (max-width: 700px) {
 
     .home-lab-content{
-        margin-top: -40px;
+        margin-top: -30px;
     }
 
     
@@ -676,6 +676,7 @@ downsize text based on screen resolutions*/
 @media (max-width: 480px) {
     .home-lab-content{
         width: 320px;
+        margin-top: -20px;
 
     }
 
